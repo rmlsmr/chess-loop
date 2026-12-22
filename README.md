@@ -24,3 +24,18 @@
 8. [Детский мат, учебные материалы ФИДЕ](https://fide.com/docs/presentations/Curriculum%20Chess%20for%20Refugees.pdf#page=104)
 9. [Защита Дамиано, C40](https://github.com/lichess-org/chess-openings/blob/master/c.tsv)
 10. [Ловушка Халосара](https://ankichess.com/openings/after/d4-d5)
+
+## Лондонская система
+
+Десять дополнительных линий за белых. Названия описывают расстановку или план чёрных. В каждой линии сохранён порядок первых 19 полуходов партии из Lichess Masters.
+
+1. [Классика · размен на g3](https://explorer.lichess.ovh/masters/pgn/k0as4oSb)
+2. [Симметрия · раннее …Bf5](https://explorer.lichess.ovh/masters/pgn/751DRMPG)
+3. [Ферзь на b6 · давление на b2](https://explorer.lichess.ovh/masters/pgn/IaDOoeoc)
+4. [Староиндийская · прорыв …e5](https://explorer.lichess.ovh/masters/pgn/Cm03rlgU)
+5. [Новоиндийская · слон на b7](https://explorer.lichess.ovh/masters/pgn/lIbVVUCI)
+6. [Голландская · пешка на f5](https://explorer.lichess.ovh/masters/pgn/wvL8wje4)
+7. [Связка · слон на g4](https://explorer.lichess.ovh/masters/pgn/0HUsil6e)
+8. [Раннее …Nc6 · взятие на c4](https://explorer.lichess.ovh/masters/pgn/c1ZM9jqe)
+9. [Джобава · схема с …g6 и …d5](https://explorer.lichess.ovh/masters/pgn/QeKUrKK5)
+10. [Погоня за слоном · раннее …Nh5](https://explorer.lichess.ovh/masters/pgn/wIOIsDJS)
