@@ -39,3 +39,18 @@
 8. [Раннее …Nc6 · взятие на c4](https://explorer.lichess.ovh/masters/pgn/c1ZM9jqe)
 9. [Джобава · схема с …g6 и …d5](https://explorer.lichess.ovh/masters/pgn/QeKUrKK5)
 10. [Погоня за слоном · раннее …Nh5](https://explorer.lichess.ovh/masters/pgn/wIOIsDJS)
+
+## Ферзевый гамбит
+
+В десяти партиях из Lichess Masters белые начинают с d4, c4 и Nf3. Все партии начинаются с 1.d4 d5 2.c4. Ссылки ведут на полные записи в формате PGN.
+
+1. [Принятый · наступление …b5 и …c4](https://explorer.lichess.ovh/masters/pgn/7nSkHboY)
+2. [Принятый · изолированная пешка d4](https://explorer.lichess.ovh/masters/pgn/CHC6dowG)
+3. [Принятый · связка …Bg4](https://explorer.lichess.ovh/masters/pgn/Ls3xqKhb)
+4. [Отказанный · защита Ласкера](https://explorer.lichess.ovh/masters/pgn/WP0eDt67)
+5. [Защита Тарраша · прорыв …d4](https://explorer.lichess.ovh/masters/pgn/kMrxHva3)
+6. [Защита Чигорина · раннее …Nc6](https://explorer.lichess.ovh/masters/pgn/vpyi4sR4)
+7. [Славянская · взятие на c4](https://explorer.lichess.ovh/masters/pgn/wDDEy97W)
+8. [Славянская · разменный вариант](https://explorer.lichess.ovh/masters/pgn/WSQurYWz)
+9. [Славянская · раннее …a6](https://explorer.lichess.ovh/masters/pgn/UbpLQJEX)
+10. [Полуславянская · меранский вариант](https://explorer.lichess.ovh/masters/pgn/72Yr5Ggz)
