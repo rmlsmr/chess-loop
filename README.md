@@ -1,10 +1,31 @@
-# Дебюты за белых
+# Шахматные дебюты
 
-Откройте `index.html` в браузере. Установка и подключение к интернету не нужны.
+Откройте [тренажёр](https://rmlsmr.github.io/chess-loop/) или локальный файл `index.html`. В ферзевом гамбите вы играете белыми, в староиндийской защите — чёрными. В каждой группе десять линий. Выберите фигуру и поле двумя нажатиями или перетащите фигуру на подсвеченное поле. За пределами доски ход отменяется. После десяти ваших ходов позиция сохраняется до смены линии.
 
-Выберите один из десяти дебютов. Перетаскивайте фигуры или нажимайте сначала на фигуру, затем на поле назначения. Чёрные отвечают по фиксированной линии. Под доской появляются пояснения к ходам. После десятого хода белых итоговая позиция остаётся на доске.
+## Староиндийская защита
 
-## Источники
+Первые десять ходов обеих сторон из партий базы мастеров Lichess.
+
+- [Классика · Мар-дель-Плата](https://explorer.lichess.ovh/masters/pgn/Bb84DDPp)
+- [Разменный вариант](https://explorer.lichess.ovh/masters/pgn/Z9m8WIvY)
+- [Система Петросяна · раннее d5](https://explorer.lichess.ovh/masters/pgn/vCWbaKm4)
+- [Земиш · подрыв …c5](https://explorer.lichess.ovh/masters/pgn/OJwnKmKw)
+- [Атака четырёх пешек](https://explorer.lichess.ovh/masters/pgn/f8kl3qGz)
+- [Система Авербаха](https://explorer.lichess.ovh/masters/pgn/x1NfADEP)
+- [Макогонов · пешка h3](https://explorer.lichess.ovh/masters/pgn/ln48UCHz)
+- [Раннее Bg5 · план с Qd2](https://explorer.lichess.ovh/masters/pgn/HGsI2RrJ)
+- [Слон на d3 · вторжение на d4](https://explorer.lichess.ovh/masters/pgn/jfAHgH1x)
+- [Конь на g3 · борьба за h5](https://explorer.lichess.ovh/masters/pgn/crY4ZXZU)
+
+## Звуки
+
+Готовые эффекты Kenney, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), встроены в HTML в формате WAV.
+
+- [Impact Sounds](https://github.com/Boyquotes/kenney-impact-sounds-for-godot/tree/999dd1684873f8b020a3aa5b26e713da21688924) — impact_wood_light_001.ogg.
+- [Interface Sounds](https://github.com/Calinou/kenney-interface-sounds/tree/4596a49eaf5a533948d49a47467f606bcdea70ff) — error_004.wav, два воспроизведения.
+
+## Источники ферзевого гамбита и архивных линий
+
 
 Названия и варианты сверены с [Lichess Chess Openings](https://github.com/lichess-org/chess-openings) (CC0). Четыре последовательности ходов взяты из партий базы Lichess Masters — [Лондонская система](https://explorer.lichess.ovh/masters/pgn/cJsGI6A4), [вариант Алапина](https://explorer.lichess.ovh/masters/pgn/cIEwGCDd), [французская защита](https://explorer.lichess.ovh/masters/pgn/e09n1mAb) и [защита Каро-Канн](https://explorer.lichess.ovh/masters/pgn/YVtNDDGm).
 
